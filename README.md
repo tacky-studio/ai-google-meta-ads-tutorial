@@ -134,3 +134,7 @@ cp campaign.example.json campaign.json
 ## 請不要上傳這些東西
 
 `campaign.json`、`.created.jsonl`、`.create-once`、`建立核對表.md` 裡面有你的帳戶名稱、帳戶編號或廣告編號。`.gitignore` 已經把它們排除了。權杖和授權檔請留在 `~/.config/` 底下，不要放進這個資料夾，也不要貼給 AI。
+
+## 授權
+
+採用 [MIT 授權](LICENSE)：可以自由使用、修改、再散布，請保留授權聲明。程式照原樣提供，不負任何保固責任。
