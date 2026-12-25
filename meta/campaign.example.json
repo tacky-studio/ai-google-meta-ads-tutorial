@@ -1,0 +1,50 @@
+{
+  "token_file": "~/.config/my-meta-ads/token",
+  "api_version": "v27.0",
+  "account": {
+    "name": "你的廣告帳戶名稱",
+    "currency": "TWD",
+    "time_zone": "Asia/Taipei"
+  },
+  "page_name": "你的粉絲專頁名稱",
+  "instagram_username": "your_instagram",
+  "campaign_name": "範例｜手工果醬｜網站流量",
+  "adset": {
+    "name": "台灣本島｜18+｜FB＋IG 動態與限動",
+    "lifetime_budget": 3000,
+    "start_time": "2027-03-01T00:00:00+0800",
+    "end_time": "2027-03-15T00:00:00+0800",
+    "age_min": 18,
+    "country": "TW",
+    "exclude_regions": [
+      {"label": "澎湖縣", "name": "Penghu", "key": "4989"},
+      {"label": "金門縣", "name": "Kinmen", "key": "4985"},
+      {"label": "連江縣", "name": "Matsu Islands", "key": "4986"}
+    ]
+  },
+  "images": {
+    "4x5": "images/feed_4x5.png",
+    "9x16": "images/story_9x16.png"
+  },
+  "feed_image": "4x5",
+  "story_image": "9x16",
+  "headline": "範例農場手工果醬｜每週現煮",
+  "description": "一罐 200 克，台灣本島宅配。",
+  "call_to_action": "SHOP_NOW",
+  "ads": [
+    {
+      "id": "A",
+      "creative_name": "手工果醬｜A 現煮開場",
+      "ad_name": "手工果醬｜A 現煮開場",
+      "body": "每週只煮一鍋，整顆草莓下鍋。一罐 200 克，台灣本島宅配。",
+      "link_url": "https://www.example.com/products/jam?utm_source=meta&utm_medium=paid_social&utm_content=a"
+    },
+    {
+      "id": "B",
+      "creative_name": "手工果醬｜B 早餐開場",
+      "ad_name": "手工果醬｜B 早餐開場",
+      "body": "早餐的吐司，抹上吃得到果粒的草莓果醬。一罐 200 克，台灣本島宅配。",
+      "link_url": "https://www.example.com/products/jam?utm_source=meta&utm_medium=paid_social&utm_content=b"
+    }
+  ]
+}

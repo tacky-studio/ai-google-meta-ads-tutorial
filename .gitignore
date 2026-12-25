@@ -1,0 +1,19 @@
+# 自己的設定和執行紀錄，裡面有帳戶名稱、帳戶編號或廣告編號，不要上傳
+campaign.json
+.validated.sha256
+.create-once
+.created.jsonl
+建立核對表.md
+
+# 廣告圖
+meta/images/*
+!meta/images/README.md
+
+# 權杖和授權檔一律不放在這個資料夾裡；萬一放了也不要上傳
+token
+*.token
+client_secret*.json
+application_default_credentials.json
+
+__pycache__/
+.DS_Store

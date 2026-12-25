@@ -1,0 +1,41 @@
+{
+  "credentials_file": "~/.config/my-google-ads/application_default_credentials.json",
+  "account": {
+    "customer_id": "0000000000",
+    "name": "你的廣告帳戶名稱",
+    "currency": "TWD",
+    "time_zone": "Asia/Taipei"
+  },
+  "campaign": {
+    "name": "範例｜手工果醬 搜尋",
+    "total_budget": 3000,
+    "start_date": "2027-03-01",
+    "end_date": "2027-03-14",
+    "final_url": "https://www.example.com/products/jam",
+    "language": {"code": "zh_TW", "id": "1018"},
+    "country_code": "TW",
+    "include_locations": ["2158"],
+    "exclude_locations": ["21101"],
+    "search_partners": false,
+    "negative_keywords": ["免費", "二手", "食譜", "做法"],
+    "banned_words": ["最便宜", "第一名", "療效"]
+  },
+  "shared_headlines": ["範例農場手工果醬", "每週小量現煮"],
+  "shared_descriptions": ["每週小量現煮，下單後三天內出貨。"],
+  "ad_groups": [
+    {
+      "name": "口味組",
+      "keywords": ["[手工果醬]", "\"草莓果醬\""],
+      "negative_keywords": ["宅配"],
+      "headlines": ["草莓果醬，吃得到果粒"],
+      "descriptions": ["整顆草莓下鍋，抹吐司、配優格都合適。"]
+    },
+    {
+      "name": "宅配組",
+      "keywords": ["[果醬 宅配]", "\"果醬 禮盒\""],
+      "negative_keywords": [],
+      "headlines": ["果醬宅配到家"],
+      "descriptions": ["台灣本島宅配，可以寫卡片當禮物。"]
+    }
+  ]
+}
